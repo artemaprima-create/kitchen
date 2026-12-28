@@ -104,3 +104,7 @@ input[type=date],input[type=time],input[type=month]{-webkit-appearance:none;appe
 input::-webkit-date-and-time-value{text-align:left;margin:0}
 .grid2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.grid2>*{min-width:0}.grid2 input{width:100%;box-sizing:border-box}
 .tiles{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}.tile{overflow-wrap:break-word;min-width:0}
+.sht{border-collapse:collapse;min-width:0}.sht th,.sht td{border:1px solid var(--bd);padding:0;text-align:center;min-width:42px}
+.sht th:first-child,.sht td:first-child{position:sticky;left:0;background:var(--pn);z-index:2;text-align:left;padding:4px 8px;min-width:110px}
+.sht input{width:42px!important;min-height:40px;margin:0!important;border:0!important;border-radius:0!important;background:transparent;text-align:center;padding:0}
+.sht .we{background:rgba(217,72,59,.13)}.sht .td{box-shadow:inset 0 0 0 2px var(--ac)}
